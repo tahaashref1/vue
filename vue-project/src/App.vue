@@ -1,10 +1,8 @@
 <template>
-  <div>
-    <newv />
-  </div>
+      <ProductList @update-cart="updateCart" />
 </template>
 
 <script setup>
-import newv from "./components/newvalid.vue";
+import { ref } from "vue";
+import ProductList from "./components/productlist.vue";
 </script>
-
